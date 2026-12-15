@@ -57,6 +57,7 @@ A. Parrhesia | Independent Researcher
 Version 1.0 | December 15, 2026
 
 **[Read the companion study on Zenodo](https://doi.org/10.5281/zenodo.25236186)**
+**[Explore Study 02 — Corpus Governance](studies/zhihu-corpus-governance/)**
 
 While the DeepSeek audit examines the downstream manifestation of epistemic bias in an AI system, the companion study investigates the upstream digital environment from which such biases may originate.
 
